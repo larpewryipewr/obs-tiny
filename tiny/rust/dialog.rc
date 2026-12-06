@@ -1,0 +1,17 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 RT_MANIFEST "app.manifest"
+201 BITMAP "../art/banner.bmp"
+
+101 DIALOGEX 0, 0, 296, 141
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "OBS Tiny Rust"
+FONT 9, "Segoe UI"
+BEGIN
+    CONTROL 201, -1, "Static", SS_BITMAP | SS_REALSIZECONTROL, 0, 0, 296, 48
+    LTEXT "Основной экран   ·   832 × 468   ·   24 кадра/с", -1, 10, 56, 278, 12
+    CONTROL "Записывать микрофон", 104, "Button", BS_AUTOCHECKBOX | WS_TABSTOP, 10, 72, 220, 14
+    LTEXT "Готово к записи", 103, 10, 91, 276, 19, SS_NOPREFIX
+    DEFPUSHBUTTON "Начать запись", 1001, 10, 115, 92, 18
+    PUSHBUTTON "Открыть папку", 1002, 109, 115, 92, 18
+END

@@ -1,0 +1,21 @@
+@OBSThemeMeta {
+    name: 'не вайбкод всё сам';
+    id: 'org.obs-tiny.Handmade';
+    extends: 'com.obsproject.Yami';
+    author: 'OBS Tiny';
+    dark: 'true';
+}
+
+@OBSThemeVars {
+    --bg_window: rgb(26, 39, 36);
+    --bg_base: rgb(23, 35, 33);
+    --primary: rgb(58, 101, 82);
+    --primary_light: rgb(76, 122, 102);
+    --primary_dark: rgb(38, 73, 60);
+}
+
+QListView#scenes {
+    background-image: url(theme:Tiny/dock.png);
+    background-position: bottom left;
+    background-repeat: no-repeat;
+}

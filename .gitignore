@@ -12,6 +12,7 @@
 !/plugins
 !/shared
 !/test
+!/tiny
 !.cirrus.xml
 !.clang-format
 !.editorconfig

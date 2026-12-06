@@ -1,3 +1,8 @@
+OBS Tiny 1.0
+============
+
+Classic и Rust для Windows x64. Скачать выпуск: https://github.com/larpewryipewr/obs-tiny/releases/tag/v1.0
+
 OBS Studio <https://obsproject.com>
 ===================================
 

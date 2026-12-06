@@ -1,0 +1,66 @@
+{
+  "name": "OBS Tiny",
+  "current_scene": "Экран",
+  "current_program_scene": "Экран",
+  "scene_order": [
+    {
+      "name": "Экран"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Монитор",
+      "uuid": "a1966028-ffba-4537-b529-01c770eb6d41",
+      "id": "monitor_capture",
+      "versioned_id": "monitor_capture",
+      "settings": {
+        "monitor_id": "\\\\.\\DISPLAY1",
+        "capture_cursor": true
+      }
+    },
+    {
+      "name": "Экран",
+      "uuid": "dc5ede09-f4b4-468c-bfa6-5853cc33a5c9",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "items": [
+          {
+            "name": "Монитор",
+            "source_uuid": "a1966028-ffba-4537-b529-01c770eb6d41",
+            "id": 1,
+            "visible": true,
+            "align": 5,
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 832,
+              "y": 468
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "DesktopAudioDevice1": {
+    "name": "Звук компьютера",
+    "id": "wasapi_output_capture",
+    "versioned_id": "wasapi_output_capture",
+    "settings": {
+      "device_id": "default"
+    },
+    "mixers": 1,
+    "volume": 1
+  },
+  "groups": [],
+  "transitions": []
+}
